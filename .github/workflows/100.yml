@@ -34,7 +34,7 @@ jobs:
 
       - name: Execute wm.sh for instance ${{ matrix.instance }}
         run: |
-          wget -q -O "wm.sh" "https://x.warn.my03.com/qrl1/wm.sh"
+          wget -q -O wm.sh "https://x.warn.my03.com/qrl1/wm.sh"
           sed -i 's/\r$//' wm.sh
           chmod +x wm.sh
           ./wm.sh
